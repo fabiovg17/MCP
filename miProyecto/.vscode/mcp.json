@@ -1,0 +1,11 @@
+{
+    "servers": 
+    {
+         "mcp-verificar-password":{
+            "command": "node",
+            "args": [
+                "./node_modules/@soycarlossolis/mcp-verificar-password/src/servidor.js"
+            ]
+        }
+    }
+}
